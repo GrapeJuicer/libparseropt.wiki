@@ -1,5 +1,3 @@
-# libparseropt
-
 ## 目次
 
 - 概要 (WIP)
