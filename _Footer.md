@@ -1,5 +1,4 @@
 ```
-```
                                                                            ,<<<<<<!'       _;;;;;:''.
                                   `''''.              `x22Y_           '$$gM#kPPPP$MA.   `$MgggggM@MBG
           <6M@@@WE};           LWgMM@@MB8+           -QBLLw@H.         +@#|`      .W@!   e@a       .:`
@@ -12,5 +11,5 @@
          :\V6Ngg$e^  v@B       'BM;        _v<.    k@T       .]@9'      u@6               ;@@
                      <w?        !<.                '!.         <gO      "@M               _MMEPPPPbgggg$P]z:
                                                                         `pg,               ,;<<<<<<_;;;^<v|`
-
-Made from [CharMovie](https://github.com/GrapeJuicer/CharMovie)
+```
+Made from [CharMovie](https://github.com/GrapeJuicer/CharMovie).
